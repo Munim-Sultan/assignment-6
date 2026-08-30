@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: #E8E8E8;">
+    <div style="border: 0px solid white; border-radius: 10px; box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3); width: 800px; margin-left: 400px; background-color: white;">
+        <form action="">
+            <div style="text-align: center; border: 2px solid #0083BE; background-color: #0078B7; margin: 0px; color: white; height: 92px; border-radius: 10px; box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);">
+                <h1 style="font-family: Arial;"><img src="./hat1.PNG" style="width: 130px; vertical-align: middle;">Student Registration Form</h1>
+            </div>
+            <div style="margin: 20px; line-height: 30px; border: 2px solid #C5D3DC; border-radius: 10px;">
+                <h3 style="background-color: #C5D3DC; margin-top: 0px; text-indent: 10px;">Personal information</h3>   
+                <label for="name" style="padding: 20px;">Full Name *</label><input style="margin-left: 31px; width: 580px;" required type="text" placeholder="Enter your full name"><br>
+                <label for="email" style="padding: 20px;">E-mail Address *</label><input required type="text" placeholder="Enter your E-mail address">
+                <label for="birth date" style="padding: 52px;">Date Of Birth *</label><input style="margin-left: 27px;" type="text" placeholder="dd/mm/yyyy"><br>
+                <label for="password" style="padding: 20px;">Password *</label><input style="margin-left: 38px;" type="password" placeholder="Enter your password" minlength="8" maxlength="16" required>
+                <label for="confirmation" style="padding: 52px;">Confirm Password*</label><input type="password" placeholder="Re-enter your password" minlength="8" maxlength="16" required><br>
+                <label for="contact" style="padding: 20px;">Contact *</label><input style="margin-left: 48px; width: 582px;" type="number" placeholder="Enter contact number" required>
+            </div>
+            <div style="margin: 20px; border: 2px solid #C5D3DC; border-radius: 10px;">
+                <h3 style="margin-top: 0px; background-color: #C5D3DC; text-indent: 10px;">Gender</h3>
+                <label for="male" style="margin-left: 20px;">Male</label><input type="radio" name="gender" value="male" required>
+                <label for="female" style="margin-left: 60px;">Female</label><input type="radio" name="gender" value="female">
+                <label for="other" style="margin-left: 60px;">Other</label><input type="radio" name="gender" value="other">
+            </div>
+            <div style="border: 2px solid #C5D3DC; border-radius: 10px; margin: 20px;">
+                <h3 style="margin-top: 0px; background-color: #C5D3DC; text-indent: 10px;">Select Course</h3>
+                <p style="margin-left: 20px;">Choose a course to enroll in (you may select multiple)</p>
+                <label for="html" style="margin-left: 20px;">HTML</label><input type="checkbox" name="course" value="html" required>
+                <label for="js" style="margin-left: 100px;">JavaScript</label><input type="checkbox" name="course" value="js">
+                <label for="python" style="margin-left: 100px;">Python</label><input type="checkbox" name="course" value="python">
+                <label for="react" style="margin-left: 100px;">React</label><input type="checkbox" name="course" value="react">
+            </div>
+            <div style="border: 2px solid #C5D3DC; margin: 20px; border-radius: 10px;">
+                <h3 style="margin-top: 0px; background-color: #C5D3DC; text-indent: 10px;">Additional information</h3>
+                <label for="place" style="margin-left: 20px;">Country/City</label><input style="margin-left: 20px;" type="text" placeholder="country/city"><br> 
+                <label for="address" style="margin-left: 20px;">Address</label><br><textarea style="margin-left: 20px;" cols="95" rows="4">Enter your Address</textarea>
+            </div>
+            <div>
+                <input type="submit" style="margin: 20px; width: 760px; height: 30px; background-color: green; border-color: green; border-radius: 10px; color: white;">
+            </div>
+        </form>
+    </div>
+</body>
+</html>
